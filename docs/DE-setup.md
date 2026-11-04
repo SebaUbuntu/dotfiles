@@ -4,9 +4,40 @@ Using GNOME on EndeavourOS
 
 ## Packages
 
-### System
+### Base
 
+- android-tools
+- htop
+- jdk-openjdk
+- libva-utils
+- python-pipx
+- vdpauinfo
+- vulkan-tools
+
+#### Intel
+
+- intel-media-driver
+- libvdpau-va-gl (+ `VDPAU_DRIVER=va_gl` in `/etc/environment`)
+- vulkan-intel
+
+#### NVIDIA
+
+- nvidia-open
+- nvidia-utils
+- nvidia-settings
+- libva-nvidia-driver
+
+#### CLEVO NP50DB
+
+- clevo-drivers-dkms-git
+- tuxedo-control-center-bin
+
+### GNOME
+
+- decibels
+- gnome-connections
 - gnome-firmware
+- gnome-remote-desktop
 - gnome-shell-extension-appindicator
   - libappindicator
   - libappindicator-gtk2
@@ -15,24 +46,20 @@ Using GNOME on EndeavourOS
   - amdgpu_top
 - gnome-shell-extension-dash-to-panel
 - gnome-shell-extension-gtk4-desktop-icons-ng
-- htop
-- libva-utils
-- openrgb
-  - i2c-tools
-- vdpauinfo
-- vulkan-tools
 
 Remove:
 
 - uxterm
 - xterm
 
-### Core
+### GUI core
 
 Install:
 
-- android-tools
-- decibels
+- google-chrome
+
+### Fun
+
 - discord
 - easyeffects
   - carla
@@ -42,23 +69,16 @@ Install:
   - mda.lv2
 - element-desktop
 - feishin
-- qsynth
-  - fluidsynth
-  - soundfont-fluid
-- gnome-connections
-- gnome-remote-desktop
-- google-chrome
-- jdk-openjdk
-- meld
-- python-pipx
+- openrgb
+  - i2c-tools
 - spotify
   - spotify-adblock
 - telegram-desktop
-- visual-studio-code-bin
 
-### $\LaTeX$
+### Office
 
 - biber
+- obsidian
 - pandoc
 - texlive
 - texlive-lang
@@ -76,33 +96,15 @@ Install:
 - intellij-idea-ultimate-edition
 - libc++
 - lineageos-devel
+- meld
 - python-poetry
 - python-virtualenv
 - ruby-bundler
 - rustrover
   - rustrover-jre
+- visual-studio-code-bin
 - webstorm
   - webstorm-jre
-
-### Intel
-
-- intel-media-driver
-- libvdpau-va-gl (+ `VDPAU_DRIVER=va_gl` in `/etc/environment`)
-- vulkan-intel
-
-### NVIDIA
-
-Install:
-
-- nvidia
-- nvidia-utils
-- nvidia-settings
-- libva-nvidia-driver
-
-### CLEVO NP50DB
-
-- clevo-drivers-dkms-git
-- tuxedo-control-center-bin
 
 ## Configuration
 
@@ -142,10 +144,6 @@ Install:
 - Order folders first
 - Enable "Create shortcut" and "Permanently delete" actions on right click menu
 
-### GNOME Terminal
-
-- Set theme variant to "Light"
-
 ### Dash icons
 
 - Google Chrome
@@ -155,10 +153,15 @@ Install:
 - Discord
 - Element
 - Spotify
-- GitKraken
+- Feishin
 - Visual Studio Code
+- Obsidian
+- GitKraken
 - Android Studio
 - Android Studio for Platform
+- IntelliJ IDEA Ultimate Edition
+- RustRover
+- WebStorm
 
 ### desktop-icons
 
@@ -166,7 +169,7 @@ Install:
 
 ### GNOME text editor
 
-- Indentation characters: Spaces
-- Tabulation spaces: 4
-- Indentation spaces: 4
+- Enable "Show line numbers"
+- Enable "Highlight current line"
+- Enable "Show panoramic map"
 - Disable "Restore session"
