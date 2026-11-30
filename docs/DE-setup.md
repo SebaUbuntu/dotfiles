@@ -42,7 +42,7 @@ Using GNOME on EndeavourOS
   - libappindicator
   - libappindicator-gtk2
 - gnome-shell-extension-arc-menu
-- gnome-shell-extension-astra-monitor
+- gnome-shell-extension-astra-monitor-git
   - amdgpu_top
 - gnome-shell-extension-dash-to-panel
 - gnome-shell-extension-gtk4-desktop-icons-ng
