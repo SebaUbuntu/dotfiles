@@ -94,6 +94,7 @@ Install:
 - ghidra
 - gitkraken
 - intellij-idea-ultimate-edition
+  - intellij-idea-ultimate-edition-jre
 - libc++
 - lineageos-devel
 - meld
