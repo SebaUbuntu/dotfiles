@@ -25,7 +25,7 @@ export PATH="${PATH}:~/.cargo/bin"
 CCACHE_EXEC="$(command -v ccache 2>/dev/null || true)"
 if [ -f "${CCACHE_EXEC}" ]; then
 	# Also check whether we have a valid ccache folder
-	for location in "/mnt/ccache" "/mnt/data/ccache" "~/ccache"; do
+	for location in "/mnt/ccache" "/mnt/data/ccache" "${HOME}/ccache"; do
 		if [ -d "${location}" ]; then
 			export CCACHE_DIR="${location}"
 			break
